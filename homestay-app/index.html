@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Homestay Explorer</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Homestay Explorer</h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#listings">Listings</a>
+        <a href="#host">Host</a>
+        <a href="#local">Local Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h2>Find cosy homestays & local attractions</h2>
+        <p>Search, book and get local guide recommendations.</p>
+        <div class="search-bar">
+          <input id="searchInput" type="text" placeholder="Search city, homestay or attraction..." />
+          <button id="searchBtn">Search</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="listings" class="container">
+      <h3>Available Homestays</h3>
+      <div id="cards" class="cards-grid"></div>
+    </section>
+
+    <section id="host" class="container host-form">
+      <h3>List your homestay</h3>
+      <form id="hostForm">
+        <input name="title" placeholder="Homestay title" required />
+        <input name="city" placeholder="City" required />
+        <input name="price" placeholder="Price per night (₹)" type="number" required />
+        <textarea name="desc" placeholder="Short description" rows="3" required></textarea>
+        <button type="submit">Submit Listing</button>
+      </form>
+      <div id="hostMsg" class="msg"></div>
+    </section>
+
+    <section id="local" class="container">
+      <h3>Local Guide Picks</h3>
+      <ul id="localList" class="local-list"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© Homestay Explorer — Built by Sunny + Bolt ⚡</div>
+  </footer>
+
+  <template id="cardTemplate">
+    <article class="card">
+      <img class="card-img" src="" alt="homestay" />
+      <div class="card-body">
+        <h4 class="card-title"></h4>
+        <p class="card-desc"></p>
+        <div class="card-meta">
+          <span class="card-city"></span>
+          <span class="card-price"></span>
+        </div>
+        <div class="card-actions">
+          <button class="viewBtn">View</button>
+          <button class="bookBtn">Book</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="scripts/app.js"></script>
+</body>
+</html>

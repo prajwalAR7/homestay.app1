@@ -1,0 +1,44 @@
+:root{
+  --accent:#1f7a8c;
+  --muted:#666;
+  --bg:#f7f7f8;
+  --card:#ffffff;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;background:var(--bg);color:#111}
+.container{max-width:1100px;margin:0 auto;padding:20px}
+.site-header{background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.logo{margin:0;padding:12px 0;font-size:20px;color:var(--accent)}
+nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+.hero{background:linear-gradient(90deg, #e8fbff, #fff);padding:40px 0;border-bottom:1px solid #eee}
+.hero h2{margin:0 0 8px;font-size:28px;color:#083d4a}
+.search-bar{margin-top:16px;display:flex;gap:8px}
+.search-bar input{flex:1;padding:10px;border:1px solid #ddd;border-radius:6px}
+.search-bar button{padding:10px 14px;border:none;background:var(--accent);color:white;border-radius:6px;cursor:pointer}
+
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:18px}
+.card{background:var(--card);border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(25,30,40,.06);display:flex;flex-direction:column}
+.card-img{width:100%;height:160px;object-fit:cover}
+.card-body{padding:14px;flex:1;display:flex;flex-direction:column}
+.card-title{margin:0 0 8px;font-size:18px}
+.card-desc{font-size:13px;color:var(--muted);flex:1}
+.card-meta{font-size:13px;color:var(--muted);display:flex;justify-content:space-between;margin-top:10px}
+.card-actions{display:flex;gap:8px;margin-top:10px}
+.card-actions button{flex:1;padding:8px;border-radius:8px;border:1px solid #eee;background:#fff;cursor:pointer}
+.card-actions .bookBtn{background:var(--accent);color:#fff;border:none}
+
+.host-form form{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}
+.host-form input, .host-form textarea{padding:10px;border-radius:8px;border:1px solid #ddd}
+.host-form button{grid-column:1/-1;padding:10px;border:none;background:#0b6b75;color:#fff;border-radius:8px;cursor:pointer}
+.msg{margin-top:8px;color:green}
+
+.local-list{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
+.local-list li{background:white;border-radius:8px;padding:12px;box-shadow:0 4px 10px rgba(0,0,0,.04)}
+.site-footer{padding:18px 0;text-align:center;color:#666;margin-top:30px}
+
+/* Responsive */
+@media (max-width:700px){
+  .host-form form{grid-template-columns:1fr}
+  .hero h2{font-size:22px}
+}
